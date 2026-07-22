@@ -1,0 +1,180 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  /* Theme CSS sets body{display:none} until designesia.js runs */
+  display: block !important;
+}
+
+#root {
+  min-height: 100%;
+}
+
+/* Theme relies on WOW.js for .wow; without it content stays invisible */
+.wow {
+  visibility: visible !important;
+}
+
+/* Theme relies on designesia.js to set .full-height to window height */
+.full-height {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  background-position: center center !important;
+}
+
+/* Keep gradient overlay edge-to-edge (percentage height fails with only min-height) */
+.full-height > .overlay-gradient {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  display: flex;
+  align-items: stretch;
+}
+
+.full-height > .overlay-gradient > .overlay-bg {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 100%;
+  height: auto;
+  box-sizing: border-box;
+}
+
+.full-height .center-y {
+  width: 100%;
+}
+
+#preloader {
+  transition: opacity 0.35s ease;
+}
+
+#preloader.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.typed-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  animation: typed-blink 0.7s step-end infinite;
+}
+
+@keyframes typed-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.react-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.react-lightbox img {
+  max-width: min(960px, 92vw);
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.react-lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 36px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.react-carousel-dots {
+  margin-top: 24px;
+}
+
+.react-carousel-dots button {
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  border: 0;
+  border-radius: 50%;
+  background: #ccc;
+  cursor: pointer;
+}
+
+.react-carousel-dots button.active {
+  background: #8849e3;
+}
+
+#gallery.pf_3_cols .gallery-item {
+  float: left;
+  width: 33.333%;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+#gallery::after {
+  content: '';
+  display: table;
+  clear: both;
+}
+
+@media (max-width: 992px) {
+  #gallery.pf_3_cols .gallery-item {
+    width: 50%;
+  }
+}
+
+@media (max-width: 600px) {
+  #gallery.pf_3_cols .gallery-item {
+    width: 100%;
+  }
+}
+
+header #menu-btn {
+  cursor: pointer;
+}
+
+header div#logo img.logo,
+header div#logo img.logo-2 {
+  height: 36px;
+  width: auto;
+  vertical-align: middle;
+}
+
+header.smaller div#logo img.logo,
+header.smaller div#logo img.logo-2 {
+  height: 28px;
+}
+
+#section-contact h4 a {
+  color: inherit;
+}
+
+#section-contact h4 a:hover {
+  color: #8849e3;
+}
+
+@media (max-width: 992px) {
+  header nav {
+    display: none;
+  }
+
+  header.header-mobile nav {
+    display: block;
+  }
+}

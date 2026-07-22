@@ -1,0 +1,53 @@
+/* 
+/* 
+	Section Background (bg.css)
+	
+	Table of Content
+	- general settings for section & subheader
+	- background settings for section
+	- media query
+/*
+
+
+/* background settings for section
+   Use longhands (not `background` shorthand) so size/repeat aren't reset to auto/repeat. */
+#section-hero { background-image: url(/images/background/11.jpg); }
+#section-hero-2 { background-image: url(/images/background/5.jpg); }
+#section-hero-3 { background-image: url(/images/background/6.jpg); }
+#section-hero-4 { background-image: url(/images/background/7.jpg); }
+#section-hero-5 { background-image: url(/images/background/8.jpg); }
+#section-hero-6 { background-image: url(/images/background/10.jpg); }
+#section-hero-7 { background-image: url(/images/background/12.jpg); }
+#section-services { background-image: url(/images/background/2.jpg); }
+#section-experiences { background-image: url(/images/background/3.jpg); }
+#section-contact { background-image: url(/images/background/4.jpg); }
+#section-services.index-2 { background-image: url(/images/background/5a.jpg); }
+#section-experiences.index-2 { background-image: url(/images/background/5b.jpg); }
+#section-services.index-4 { background-image: url(/images/background/6a.jpg); }
+#section-experiences.index-4 { background-image: url(/images/background/6b.jpg); }
+#section-testimonial.index-4 { background-image: url(/images/background/6c.jpg); }
+#section-testimonial.index-8 { background-image: url(/images/background/13.jpg); }
+#section-services.index-5 { background-image: url(/images/background/7a.jpg); }
+#section-experiences.index-5 { background-image: url(/images/background/7b.jpg); }
+#section-services.index-6 { background-image: url(/images/background/8.jpg); }
+#section-services.index-7 { background-image: url(/images/background/11.jpg); }
+#section-experiences.index-6 { background-image: url(/images/background/8.jpg); }
+#section-contact.index-6 { background-image: url(/images/background/8.jpg); }
+#section-about.side-bg .background-image { background-image: url(/images/background/s1.jpg); }
+body.custom-bg-1 { background: none; }
+#section-about.index-8.side-bg .background-image { background-image: url(/images/background/s2.jpg); }
+
+section {
+  background-color: #1a1a2e;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: scroll;
+}
+
+#subheader {
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: scroll;
+}
